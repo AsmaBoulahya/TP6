@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "TP6"
+rootProject.name = "TP6-2"
 include(":app")
  
